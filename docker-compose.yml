@@ -20,6 +20,8 @@ services:
       - --dir=/var/lib/telegram-bot-api
       - --log=/app/info.log
       - --verbosity=3
+      - --api-id=${TELEGRAM_API_ID}
+      - --api-hash=${TELEGRAM_API_HASH}
 
 volumes:
   telegram-bot-api-data:
